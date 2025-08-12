@@ -149,5 +149,5 @@ public class Main {
         System.out.println(monthNumber + " месяц принадлежит к сезону " + season);
 
     }
-
+//Konec
 }
